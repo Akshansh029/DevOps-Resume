@@ -1,0 +1,270 @@
+%-------------------------
+% Resume in Latex
+% Author: Akshansh
+%------------------------
+
+\documentclass[a4paper,11pt]{article}
+\usepackage{latexsym}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{ragged2e}
+\usepackage{fontawesome}
+\usepackage[empty]{fullpage}
+\usepackage{wrapfig}
+\usepackage{lipsum}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{geometry}
+\usepackage{marvosym}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{multicol}
+\usepackage{graphicx}
+\usepackage{cfr-lm}
+\usepackage[T1]{fontenc}
+\usepackage{color}
+\definecolor{mygrey}{gray}{0.82}
+\setlength{\multicolsep}{0pt} 
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\geometry{left=1.4cm, top=0.8cm, right=1.2cm, bottom=1cm}
+\usepackage[most]{tcolorbox}
+\tcbset{
+    frame code={},
+    center title,
+    left=0pt,
+    right=0pt,
+    top=0pt,
+    bottom=0pt,
+    colback=gray!20,
+    colframe=white,
+    width=\dimexpr\textwidth\relax,
+    enlarge left by=-2mm,
+    boxsep=4pt,
+    arc=0pt,outer arc=0pt,
+}
+
+\urlstyle{same}
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Make itemize lists tight and consistent globally (prevents layout shifts)
+\setlist[itemize]{leftmargin=*, labelsep=0mm, topsep=0pt, partopsep=0pt, parsep=0pt, itemsep=1pt}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item{
+    \textbf{#1}{\hspace{0.5mm}#2 \vspace{-0.5mm}}
+  }
+}
+
+\newcommand{\resumePOR}[3]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1}\hspace{0.3mm}#2 & \textit{\small{#3}} 
+    \end{tabular*}
+    \vspace{-2mm}
+}
+
+\newcommand{\resumeSubheading}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & \textit{\footnotesize{#4}} \\
+        \textit{\footnotesize{#3}} &  \footnotesize{#2}\\
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeProject}[2]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & \textit{\footnotesize{#2}}
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+\renewcommand{\labelitemi}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,labelsep=0mm]}
+\newcommand{\resumeHeadingSkillStart}{\begin{itemize}[leftmargin=*,itemsep=1.7mm, rightmargin=2ex]}
+\newcommand{\resumeItemListStart}{\begin{justify}\begin{itemize}[leftmargin=3ex, rightmargin=2ex, noitemsep,labelsep=1.2mm,itemsep=0mm]\small}
+
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{2mm}}
+\newcommand{\resumeHeadingSkillEnd}{\end{itemize}\vspace{-2mm}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\end{justify}\vspace{-2mm}}
+\newcommand{\cvsection}[1]{%
+\vspace{2mm}
+\begin{tcolorbox}
+    \textbf{\large #1}
+\end{tcolorbox}
+    \vspace{-4mm}
+}
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}%
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}%
+\newcolumntype{C}{>{\centering\arraybackslash}X}%
+%---- End of Packages and Functions ------
+
+%-----------------------------------------------------------
+%Custom commands
+\newcommand{\resitem}[1]{\item #1 \vspace{-2pt}}
+\newcommand{\resheading}[1]{{\small \colorbox{mygrey} { \begin{minipage}{0.99\textwidth}{\textbf{#1 \vphantom{p\^{E}}}}\end{minipage}}}}
+\newcommand{\ressubheading}[3]{
+\begin{tabular*}{6.62in}{l @{\extracolsep{\fill}} r}
+    \textsc{{\textbf{#1}}} & \rightline\textsc{\textit{[#2]}} \\
+\end{tabular*}\vspace{-8pt}}
+%-----------------------------------------------------------
+
+
+\begin{document}
+%----------HEADING-----------------
+\begin{center}
+    {\Huge \scshape AKSHANSH SINGH} \\ \vspace{3pt}
+    \vspace{3pt}
+    \small \raisebox{-0.1\height}\faPhone\ +91-8120593669 ~ \href{mailto:akshanshsingh00@gmail.com}{\raisebox{-0.2\height}\faEnvelope\  \underline{akshanshsingh00@gmail.com}} ~ 
+    \href{https://www.linkedin.com/in/akshansh-singh-3b6718250/}{\raisebox{-0.2\height}\faLinkedin\ \underline{Linkedin}} \\ \vspace{1mm} ~
+    \href{https://github.com/Akshansh029}{\raisebox{-0.2\height}\faGithub\ \underline{GitHub} } ~
+    \href{https://akshansh-singh.vercel.app/}{\raisebox{-0.2\height}\faGlobe\ \underline{Portfolio} }
+    \vspace{-8pt}
+\end{center}
+
+\fontfamily{cmr}\selectfont
+
+\vspace{3mm}
+% Education: use resumeSubheading but wrap in a group and keep small font
+\resheading{\textbf{EDUCATION}}\\[3pt]
+\begingroup
+\small                       % match the old table small font
+\setlength{\parskip}{0pt}    % reduce paragraph gap
+% tighten the item spacing locally for visual parity with tabularx
+\begin{itemize}[leftmargin=*,labelsep=2mm,topsep=1pt,partopsep=0pt,parsep=0pt,itemsep=1pt]
+  \item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{Vellore Institute of Technology} & \textit{\footnotesize{Sept 2022 -- Jun 2026}} \\
+        \textit{\footnotesize{Bachelor of Technology in Electrical and Electronics Engineering, CGPA: 9.0}} &  \footnotesize{Chennai, India}\\
+    \end{tabular*}
+    \vspace{-2.4mm}
+
+  \item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{DAV Public School} & \textit{\footnotesize{2021 -- 2022}} \\
+        \textit{\footnotesize{Higher Secondary (Class XII) — Percentage: 95\%}} &  \footnotesize{Bishrampur, CG, India}\\
+    \end{tabular*}
+    \vspace{-2.4mm}
+
+  \item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{DAV Public School} & \textit{\footnotesize{2019 -- 2020}} \\
+        \textit{\footnotesize{Secondary (Class X) — Percentage: 89.6\%}} &  \footnotesize{Bishrampur, CG, India}\\
+    \end{tabular*}
+    \vspace{-2.4mm}
+\end{itemize}
+\endgroup
+
+
+%-----------EXPERIENCE-----------------
+\vspace{3mm}
+\resheading{\textbf{EXPERIENCE}}\\
+
+  \resumeSubHeadingListStart
+    \resumeSubheading
+  { Full-stack Developer}{Chennai, India}
+  { NexEV}{May 2025 -- Jul 2025}
+  \resumeItemListStart
+    \item {Developed and optimized responsive pages for the NexEV website using React, improving navigation flow and page-load performance by 35\%.}
+    \item {Built and secured authentication workflows in the React Native mobile app implementing email/password and Google OAuth via Supabase with 99.5\% authentication success rate.}
+    \item {Collaborated closely with UI/UX designers and backend engineers using Agile methodologies, maintaining code quality standards and implementing automated testing practices.}
+  \resumeItemListEnd
+    
+    \resumeSubheading
+      { Software Engineering Internship Simulation}{Remote}
+      { GE Aerospace}{Dec 2024 -- Jan 2025}
+    \resumeItemListStart
+        \item {Completed a Vue.js UI development simulation for the Frontend Development Team, demonstrating proficiency in Vue SFC Playground.}
+        \item {Drafted clear technical requirements for supply chain optimization feature, suggesting optimal order times for aircraft parts with projected 20\% cost reduction.}
+        \item {Explored DevOps strategies to align technical specifications with business requirements, ensuring scalable and maintainable solutions.}
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------------
+\vspace{0mm}
+\resheading{\textbf{PROJECTS}}\\
+\resumeSubHeadingListStart
+        
+      \resumeProject
+      {{ Kubernetes GitOps Voting Application} $|$ {Kubernetes, ArgoCD, Docker, AWS EC2, Kind} \href{https://github.com/Akshansh029/k8s-kind-voting-app}{\faGithub} } %Project Name
+      {Aug 2025} %Event Dates
+        
+      \resumeItemListStart
+            \item{Deployed a microservices-based voting application on a multi-node \textbf{Kubernetes} cluster using Kind, featuring 3 nodes with automatic GitOps synchronization via \textbf{ArgoCD} for continuous deployment.}
+            \item{Implemented container orchestration with 5 microservices (Vote, Result, Worker, Redis, PostgreSQL) achieving \textbf{zero-downtime} deployments and horizontal scaling capabilities through Kubernetes manifests.}
+          \resumeItemListEnd
+
+\resumeProject
+      {{ Full-Stack Chat Application with Kubernetes} $|$ {Kubernetes, Docker, NGINX Ingress, Minikube} \href{https://github.com/Akshansh029/Full-stack-chat-app-K8s}{\faGithub} } %Project Name
+      {Jul 2025} %Event Dates
+        
+      \resumeItemListStart
+            \item{Orchestrated deployment of a real-time chat application on Kubernetes using 3-tier architecture with 3 microservices (React.js frontend, Node.js backend, and MongoDB database).}
+            \item{Configured advanced Kubernetes networking including \textbf{NGINX Ingress} Controller for external routing, ClusterIP services for internal communication, and load balancing.}
+            \item {Established automated scaling with \textbf{HPA} (Horizontal Pod Autoscaler), implemented comprehensive monitoring through Kubernetes Dashboard achieving 99.9\% uptime and sub-100ms response times}
+          \resumeItemListEnd
+
+    \resumeProject
+      {{ Enterprise Jenkins CI/CD Pipeline} $|$ {Jenkins, Maven, SonarQube, Docker, AWS ECR, AWS ECS} }
+      {Jun 2025} %Event Dates
+        
+      \resumeItemListStart
+            \item{Built end-to-end \textbf{CI/CD pipeline} using \textbf{Jenkins}, Maven, SonarQube, Nexus and AWS ECR integration — cut median build time by 60\%.}
+            \item{Implemented \textbf{Docker} containerization with AWS ECS Fargate deployment and Load Balancer configuration for automated container orchestration and traffic distribution.}
+            \item {Configured secure AWS integration using IAM roles, \textbf{ECR repository} management, and Slack notifications for complete automation from code commit to production.}
+          \resumeItemListEnd
+    
+  \resumeSubHeadingListEnd
+
+\resheading{\textbf{TECHNICAL SKILLS}}\\ 
+\vspace{2mm}
+
+ \resumeHeadingSkillStart
+  \resumeSubItem{ Core DevOps Tools:}
+    {Linux, Git \& GitHub, Bash Scripting, VirtualBox, Vagrant}
+  \resumeSubItem{ CI/CD \& Cloud Automation:}
+    {GitHub Actions, Jenkins, ArgoCD, AWS Fundamentals (EC2, S3, IAM, ECR, ECS), Infrastructure Automation}
+  \resumeSubItem{ Containerization \& Orchestration:}
+    {Docker, Kubernetes, Microservices Architecture, Service Mesh, Helm Charts}
+  \resumeSubItem{ Monitoring and Observability:}
+    {Prometheus, Grafana, CloudWatch}
+\resumeHeadingSkillEnd
+
+
+\vspace{6mm}
+\resheading{\textbf{ACHIEVEMENTS AND CO-CURRICULAR ACTIVITIES}}\\
+\vspace{1mm}
+
+\resumeSubHeadingListStart
+  \resumePOR{Winner, Google Gen AI Hackathon (Akasa Air track)}
+    {– 30,000+ participants}
+    {Oct 2024}
+\vspace{1mm}
+
+  \resumePOR{Member, IEEE CompSoc (Design and UI/UX)}
+    {}
+    {May 2023 -- May 2025}
+\resumeSubHeadingListEnd
+
+
+%-------------------------------------------
+\end{document}
